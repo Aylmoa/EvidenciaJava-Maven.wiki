@@ -18,7 +18,7 @@ Variables:
 4. String doctor;
 5. String paciente;
 
-Main
+* Main
 Contiene la mayoria del procesamiento del programa, interactua entre sus diferentes metodos para poder cargar y guardar los archivos json
 Metodos:
 
