@@ -1,0 +1,1 @@
+Esta pequeña aplicación le permite al usuario leer y agragar archivos json con el proposito de agendar citas de hospital y agregar pacientes y doctores al repositorio de este
